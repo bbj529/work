@@ -14,7 +14,7 @@ df = pd.read_csv(file_path, sep='\t')
 df = df.iloc[:, 1:]  # 删除index列
 
 peaks = find_peaks_in_segments(df['outerAngles'], 10)
-
+print ("kk")
 
 
 
