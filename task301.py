@@ -18,7 +18,7 @@ if __name__ == "__main__":
     y1 = data[0:, 0]
     y2 = data[0:, 1]
     realAngles = data[:, 2]
-    angles=np.arctan2(y1,y2)
+    
 
 
     
@@ -28,7 +28,7 @@ if __name__ == "__main__":
 
     print(angle)
 
-    print("jj")
+    print("hh")
 
     plt.plot(angle)
     plt.show()
