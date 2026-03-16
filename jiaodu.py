@@ -45,8 +45,6 @@ avg_speed_ratio = sum(speed_ratios)/len(speed_ratios)
 
 print(avg_speed_ratio)
 
-plt.plot(speed_ratios)
-plt.show()
 
 
 
