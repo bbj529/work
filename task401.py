@@ -97,8 +97,7 @@ if __name__ == "__main__":
      
 
 
-    plt.plot(speed_ratios)
-    plt.show()
+   
     
 """
 def find_peaks_in_segments(data, segment_size):
