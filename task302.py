@@ -38,7 +38,7 @@ if __name__ == "__main__":
         if y5[i]>359:
             y5[i]-=359   
       
-    print(angle)
+   
     plt.plot(y5)
     
 
